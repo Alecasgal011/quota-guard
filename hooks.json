@@ -1,0 +1,18 @@
+{
+  "quota-guard": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/quota_guard.py --hook-session-start",
+        "timeout": 15
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/quota_guard.py --hook-pre-invocation",
+        "timeout": 15
+      }
+    ]
+  }
+}

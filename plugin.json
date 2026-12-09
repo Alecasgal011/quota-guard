@@ -1,0 +1,6 @@
+{
+  "name": "quota-guard",
+  "version": "1.0.0",
+  "description": "Vigila la cuota semanal por particiones diarias y optimiza el consumo de tokens.",
+  "author": "alejandro"
+}
